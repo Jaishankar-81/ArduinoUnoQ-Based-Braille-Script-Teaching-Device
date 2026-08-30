@@ -1,2 +1,6 @@
-# ArduinoUnoQ-Based-Braille-Script-Teaching-Device
-ArduinoUnoQ Based Braille Script Teaching Device
+# AI-Powered-Self-Learning-Braille-Script-Teaching-Device-for-Visually-Impaired
+This project shows how to make a self-learning Braille script teaching device for visually impaired. It basically does two functions, it teaches braille alphabets and can take a self test of the user. The device performs the above two functions through two way voice communication. This feature makes the device self-learning.
+
+Details of this project are given in [/doc/ai_based_braille_script_teaching_project.pdf](https://github.com/Jaishankar-81/AI-Powered-Self-Learning-Braille-Script-Teaching-Device-for-Visually-Impaired/blob/main/doc/ai_based_braille_script_teaching_project.pdf)
+
+The project software part is developed with [CASP](https://aadhuniklabs.com/casp-resources/). The logic specific to this project is developed in C++ code and used in the form of custom blocks ([braille_test_blk](https://github.com/Jaishankar-81/AI-Powered-Self-Learning-Braille-Script-Teaching-Device-for-Visually-Impaired/tree/main/braille_mpu/blocks/braille_test_blk/src) and [braille_write_blk](https://github.com/Jaishankar-81/AI-Powered-Self-Learning-Braille-Script-Teaching-Device-for-Visually-Impaired/tree/main/braille_mpu/blocks/braille_write_blk/src) along with other CASP blocks.
